@@ -1,0 +1,7 @@
+﻿services:
+  timetracker:
+    image: timetracker
+    build:
+      context: .
+      dockerfile: Dockerfile
+
